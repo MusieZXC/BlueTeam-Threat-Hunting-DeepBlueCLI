@@ -1,0 +1,2 @@
+C:\Windows\System32\svchost.exe
+C:\Windows\System32\ctfmon.exe

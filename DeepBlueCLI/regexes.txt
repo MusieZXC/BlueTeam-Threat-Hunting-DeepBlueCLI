@@ -1,0 +1,8 @@
+# Suspicious PowerShell Download Cradles
+Net\.WebClient|DownloadString|DownloadFile|Invoke-WebRequest|iwr|curl|wget
+
+# Obfuscation & Encoded Commands
+-e\s+|-enc\s+|-encodedcommand\s+|FromBase64String|IO\.Compression
+
+# Known Attack Tooling & Mimikatz
+lsadump::sam|sekurlsa::logonpasswords|Invoke-Mimikatz|PsExec|wmic\s+process\s+call\s+create
